@@ -1,0 +1,72 @@
+Maré Morta | Autoria: calielfpinheiro12-sketch
+
+MARÉ MORTA — Zumbis atacam Fortaleza
+Jogo solo offline em primeira pessoa | Linux x86_64
+
+COMO ABRIR
+Extraia o arquivo compactado, abra um terminal na pasta Mare-Morta-1.6 e execute:
+  ./mare-morta
+Se o Fedora indicar que falta libSDL2-2.0.so.0, instale a biblioteca:
+  sudo dnf install 'libSDL2-2.0.so.0()(64bit)'
+Em outra arquitetura Linux com SDL2, GCC e make instalados, recompile com:
+  make -B
+
+A MISSÃO
+A transmissão de emergência caiu. Parta da Feirinha, atravesse o Meireles
+e alcance o Mucuripe numa versão estilizada da orla. A placa amarela com !
+marca uma antena. Aproxime-se e pressione E. Ligue todas as seis e use E
+junto à jangada. O indicador no alto aponta para o objetivo mais próximo.
+
+CONTROLES
+W / S              avançar / recuar
+A / D              deslocar para a esquerda / direita
+Mouse              virar a câmera na horizontal
+Setas              cima/baixo andam, esquerda/direita giram
+Shift              correr a pé
+Espaço             pular a pé; um salto bem cronometrado evita a mordida
+Clique ou Ctrl esq. disparar o emissor de pulso
+F ou clique direito golpear com o remo, sem consumir cargas
+Q                  usar soro
+E                  ativar antena, embarcar, pegar ou deixar veículo
+M                  ligar/desligar som
+Esc                pausar; pressione Esc de novo para fechar
+Enter              começar, continuar ou jogar novamente
+
+SUPRIMENTOS E VEÍCULOS
+Passe por cima das caixas para recolhê-las. As amarelas dão oito cargas;
+as verdes dão uma dose de soro. Você começa com uma dose. O soro cura
+a infecção e recupera até 35 pontos de vida. Depois da primeira mordida,
+o contador dá 20 segundos para se tratar. Outras mordidas tiram vida.
+Desça do veículo com E antes de aplicar o soro. Para operar uma antena,
+aperte E para descer e E novamente para ligá-la.
+A bicicleta é rápida e o buggy derruba zumbis em movimento.
+Os controles de direção são os mesmos dos deslocamentos a pé.
+
+A RÁDIO AVISA QUANDO O CAOS CHEGA
+O paredão de forró desvia a horda. A maré lunar aumenta a altura dos pulos.
+A entrega maluca espalha suprimentos. O arrastão de patins traz reforços
+e acelera os zumbis. A sequência varia entre partidas.
+
+DETALHES
+Versão 1.6 — mapa de 192 × 40 células, com ruas laterais e praça.
+Resolução interna fixa de 640 × 360; redimensione a janela para ampliar.
+Renderização por raycasting e sprites; limite de 24 zumbis ativos.
+O pacote contém o executável e os fontes C com os gráficos incorporados.
+A partida dura uma sessão; fechar o jogo encerra o progresso.
+
+MOVIMENTO
+F3 mostra teclas, velocidade e distância percorrida durante a partida.
+./mare-morta --teste-movimento abre uma área de teste sem inimigos.
+./mare-morta --x11 joga com leitura direta de WASD em X11 ou XWayland.
+./mare-morta --teste-movimento --x11 testa esse modo. Esc sai do teste.
+
+TRILHA SONORA
+Vento do Mucuripe é um baião chiptune original em 2/4. Esc pausa a faixa
+e Enter retoma do mesmo ponto. M alterna o som do jogo.
+
+A HORDA
+O errante de verde tem velocidade média. O corredor de faixa laranja é
+mais rápido e cai com um pulso. O pescador de chapéu de palha é lento,
+resiste a quatro pulsos e tem a mordida mais forte. Cada tipo tem sua voz.
+Rosnados ocasionais indicam proximidade; a mordida tem um som mais curto.
+Para instalar o jogo com seu ícone no menu do Fedora, execute ./instalar-icone.sh nesta pasta.
